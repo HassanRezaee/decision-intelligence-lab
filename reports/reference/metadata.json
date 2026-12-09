@@ -1,0 +1,99 @@
+{
+  "config": {
+    "data": "data/bike_daily.csv",
+    "unit_rentals": 100,
+    "forecast_start": 20,
+    "test_start": 78,
+    "test_stop": 104,
+    "residual_window": 20,
+    "capacity_factors": [
+      0.8,
+      1.0,
+      1.2
+    ],
+    "risk_alpha": 0.9,
+    "risk_weight": 0.35,
+    "risk_time_limit": 2.0,
+    "shortage_cost": [
+      2.5,
+      5.0
+    ],
+    "excess_cost": [
+      0.7,
+      0.7
+    ],
+    "booking_cost": [
+      0.25,
+      0.25
+    ],
+    "daily_capacity_factor": 1.4,
+    "cell_capacity_factor": 1.8
+  },
+  "dataset_sha256": "2105eebca37f014572ebb57384f25ffa86bb5a608c4a022e37828912c179f8f1",
+  "complete_weeks": 104,
+  "test_weeks": 26,
+  "first_test_week": "2012-07-02",
+  "last_test_week": "2012-12-24",
+  "policy_evaluations": 624,
+  "allocation_rows": 8736,
+  "forecast_rows": 1456,
+  "scenario_rows": 7280,
+  "environment": {
+    "python": "3.13.5",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "scikit_learn": "1.8.0",
+    "pandas": "2.2.3"
+  },
+  "paired_cost_delta_vs_ridge_point": {
+    "boosting_point": {
+      "difference": -1.0441153846153821,
+      "ci_low": -35.86848365384615,
+      "ci_high": 39.04565576923078,
+      "block_weeks": 4,
+      "n_weeks": 26,
+      "replicates": 3000
+    },
+    "historical": {
+      "difference": -16.872500000000002,
+      "ci_low": -46.158239423076914,
+      "ci_high": 16.96227115384614,
+      "block_weeks": 4,
+      "n_weeks": 26,
+      "replicates": 3000
+    },
+    "last_week": {
+      "difference": 34.71511538461539,
+      "ci_low": -18.110120192307683,
+      "ci_high": 99.21896538461537,
+      "block_weeks": 4,
+      "n_weeks": 26,
+      "replicates": 3000
+    },
+    "ridge_cvar": {
+      "difference": -41.183423076923084,
+      "ci_low": -73.07999423076923,
+      "ci_high": -9.15347499999999,
+      "block_weeks": 4,
+      "n_weeks": 26,
+      "replicates": 3000
+    },
+    "ridge_quantile": {
+      "difference": -17.538923076923076,
+      "ci_low": -55.82685769230768,
+      "ci_high": 18.00942115384617,
+      "block_weeks": 4,
+      "n_weeks": 26,
+      "replicates": 3000
+    },
+    "ridge_stochastic": {
+      "difference": -44.944730769230766,
+      "ci_low": -73.66980288461538,
+      "ci_high": -15.385911538461498,
+      "block_weeks": 4,
+      "n_weeks": 26,
+      "replicates": 3000
+    }
+  }
+}

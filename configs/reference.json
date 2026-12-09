@@ -1,0 +1,17 @@
+{
+  "data": "data/bike_daily.csv",
+  "unit_rentals": 100,
+  "forecast_start": 20,
+  "test_start": 78,
+  "test_stop": 104,
+  "residual_window": 20,
+  "capacity_factors": [0.8, 1.0, 1.2],
+  "risk_alpha": 0.9,
+  "risk_weight": 0.35,
+  "risk_time_limit": 2.0,
+  "shortage_cost": [2.5, 5.0],
+  "excess_cost": [0.7, 0.7],
+  "booking_cost": [0.25, 0.25],
+  "daily_capacity_factor": 1.4,
+  "cell_capacity_factor": 1.8
+}

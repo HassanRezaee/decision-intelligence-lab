@@ -1,0 +1,21 @@
+name: Tests and reference verification
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    env:
+      OMP_NUM_THREADS: '1'
+      OPENBLAS_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m pip install -r requirements-reference.txt
+      - run: python -m pip install -e '.[dev,api]'
+      - run: pytest -q --cov=decision_lab --cov-report=term
+      - run: python scripts/verify_results.py --out reports/reference
